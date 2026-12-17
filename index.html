@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty - Guia de Personagens</title>
+    <!-- Vincula o arquivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Rick and Morty</h1>
+        <p>Guia de personagens consumindo a API oficial</p>
+
+        <!-- Barra de filtros: nome e status -->
+        <form id="filter-form" class="filters">
+            <input 
+                type="text" 
+                id="name-input" 
+                placeholder="Buscar por nome (ex: Rick, Morty)..." 
+                autocomplete="off"
+            >
+
+            <select id="status-select">
+                <option value="">Todos os status</option>
+                <option value="alive">Vivo</option>
+                <option value="dead">Morto</option>
+                <option value="unknown">Desconhecido</option>
+            </select>
+
+            <button type="submit">Filtrar</button>
+        </form>
+    </header>
+
+    <main class="container">
+        <!-- Mensagem de carregamento ou erro -->
+        <p id="status-message" class="status-message"></p>
+
+        <!-- Grade onde o JavaScript vai inserir os cartões -->
+        <section id="characters-grid" class="characters-grid"></section>
+
+        <!-- Botões de paginação -->
+        <div class="pagination">
+            <button id="prev-btn" type="button">&laquo; Anterior</button>
+            <span id="page-info">Página 1</span>
+            <button id="next-btn" type="button">Próxima &raquo;</button>
+        </div>
+    </main>
+
+    <!-- Vincula o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
